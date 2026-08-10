@@ -2,13 +2,18 @@ import React from 'react'
 import { VscGraph } from "react-icons/vsc";
 import { RiAccountCircleLine } from "react-icons/ri";
 import { RxDashboard } from "react-icons/rx";
+import { CgDetailsMore } from "react-icons/cg";
 
 
-const Side_Nave = () => {
+
+const Side_Nave = ({bit, show}) => {
   return (
     <div 
-    className='w-screen lg:w-70 sm:w-70 md:w-70 h-15 lg:h-screen md:h-screen sm:h-screen max-sm:absolute max-sm:bottom-0 max-sm:rounded-2xl bg-blue-950 p-2 pt-10 max-sm:flex max-sm:justify-evenly max-sm:items-center max-sm:pt-0'
+    className='w-screen lg:w-70 sm:w-70 md:w-70 
+    h-15 lg:h-screen md:h-screen sm:h-screen bg-blue-950 p-2 pt-10 
+    max-sm:absolute max-sm:bottom-0 max-sm:rounded-2xl max-sm:items-center max-sm:pt-0 max-sm:flex max-sm:justify-evenly '
     >
+      
     <div className="
   flex flex-col gap-3
   max-sm:flex-row
@@ -18,7 +23,16 @@ const Side_Nave = () => {
   max-sm:px-2
   max-sm:gap-2
   max-sm:z-50
+
 ">
+  {/* icon */}
+      <i className='w-20 h-11 rounded-2xl text-center mb-5 text-white text-2xl cursor-pointer absolute top-1 left-28 
+         hover:bg-white hover:text-black transition-all duration-300
+         max-sm:invisible ..." 
+'
+         onClick={show}
+      > // </i>
+
 
   <div className="
     w-full h-15 rounded-2xl
