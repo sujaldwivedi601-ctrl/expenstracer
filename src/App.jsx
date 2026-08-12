@@ -2,6 +2,7 @@ import Side_Nave from "./component/Side-Nave"
 import All_expens from "./component/All-expens"
 import { useState, useEffect } from "react"
 
+// screen size
 function useIsMobile() {
   const [isMobile, setIsMobile] = useState(() => window.matchMedia("(max-width: 650px)").matches)
   useEffect(() => {

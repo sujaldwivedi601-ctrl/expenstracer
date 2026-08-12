@@ -11,6 +11,7 @@ const All_expens = ({ bit, show }) => {
 
   return (
     <div className='w-screen h-screen bg-cyan-800 relative'>
+    {/* top navigation */}
       <div className="w-full h-15 p-2 bg-red-950 flex">
         {!bit && (
           <i
@@ -32,6 +33,14 @@ const All_expens = ({ bit, show }) => {
         </button>
       </div>
 
+      <div className="w-full h-screen bg-amber-300 p-3">
+        
+        {toggle && <List_itm />}
+
+      </div>
+
       </div>
       )
     }
+
+    export default All_expens ;
