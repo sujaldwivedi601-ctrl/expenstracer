@@ -14,7 +14,7 @@ const List_itm = () => {
   return (
     <div className='w-80 h-140 bg-blue-200  rounded-3xl p-2 m-3 flex-col max-sm:w-[80vw]'>
       <h1 className='text-15 ml-3 '> Select categary </h1>
-      <select className='w-[70vw] m-1 rounded-2xl bg-black text-white p-2 text-center' onChange={(elem)=>{selected(elem)}}>
+      <select className='w-48 m-1 rounded-2xl bg-black text-white p-2 text-center' onChange={(elem)=>{selected(elem)}}>
         <option>---- Select Any ------</option>
         <option className='hover:bg-green-200'> Grocery </option>
         <option className='hover:bg-green-200'> Food </option>

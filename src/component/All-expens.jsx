@@ -33,9 +33,10 @@ const All_expens = ({ bit, show }) => {
         </button>
       </div>
 
-      <div className="w-full h-screen bg-amber-300 p-3">
+      <div className="w-full h-screen bg-amber-300 p-3 overflow-y-auto flex max-sm:flex-col">
         
         {toggle && <List_itm />}
+        <Items bit={bit}/>
 
       </div>
 
