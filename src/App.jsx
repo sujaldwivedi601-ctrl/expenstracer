@@ -15,22 +15,16 @@ function useIsMobile() {
 
 const App = () => {
   const isMobile = useIsMobile()
-  const [flg, setflg] = useState(0)
+  const [flg, setflg] = useState(false)
 
-
-
-
-
-
-
-  function hide(){
+  function hide() {
     setflg(!flg)
   }
+
   return (
-    <div className='flex relative'>
-      {(flg || isMobile) && <Side_Nave bit={flg} show={hide}/>}
-      <All_expens bit={flg} show={hide}/>
-      
+    <div className="flex relative">
+      {(flg || isMobile) && <Side_Nave show={hide} />}
+      <All_expens bit={flg} show={hide} />
     </div>
   )
 }
